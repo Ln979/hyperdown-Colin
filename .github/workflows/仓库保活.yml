@@ -1,4 +1,4 @@
-name: Repository Keepalive
+name: 仓库保活
 
 on:
   schedule:
